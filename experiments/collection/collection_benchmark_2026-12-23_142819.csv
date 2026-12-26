@@ -1,0 +1,13 @@
+﻿bvid,title,duration_seconds,page_danmaku_count,total_segments,strategy,requests,returned_records,unique_danmaku,new_vs_pool,overlap_with_pool,elapsed_seconds,coverage_proxy,stop_reason
+BV1FS8J6iE49,【沈月】当我变得慢慢的 就会出现这样慢慢的深夜电台,,,,fixed_pool,1,1200,1200,0,0,0.236,0.187852,single_pool_request
+BV1FS8J6iE49,【沈月】当我变得慢慢的 就会出现这样慢慢的深夜电台,,,,full_segments,1,144,144,136,8,0.391,0.022542,all_planned_segments
+BV1FS8J6iE49,【沈月】当我变得慢慢的 就会出现这样慢慢的深夜电台,,,,pool_plus_all_segments,2,1344,1336,136,8,0.627,0.209142,all_sources_union
+BV1FS8J6iE49,【沈月】当我变得慢慢的 就会出现这样慢慢的深夜电台,,,,adaptive_agent,1,1200,1200,0,0,0.236,0.187852,pool_only
+BV1n21Ez9EQs,最想回家的一集 | 骑有此理环海南岛篇EP03,,,,fixed_pool,1,7200,7200,0,0,0.329,0.536673,single_pool_request
+BV1n21Ez9EQs,最想回家的一集 | 骑有此理环海南岛篇EP03,,,,full_segments,7,924,924,279,645,10.511,0.068873,all_planned_segments
+BV1n21Ez9EQs,最想回家的一集 | 骑有此理环海南岛篇EP03,,,,pool_plus_all_segments,8,8124,7479,279,645,10.84,0.557469,all_sources_union
+BV1n21Ez9EQs,最想回家的一集 | 骑有此理环海南岛篇EP03,,,,adaptive_agent,8,8124,7479,279,645,10.84,0.557469,stop_completed
+BV1goUhzLET4,手套看着好好的，戴上却会出事,,,,fixed_pool,1,0,0,0,0,0.098,,single_pool_request
+BV1goUhzLET4,手套看着好好的，戴上却会出事,,,,full_segments,1,0,0,0,0,0.115,,all_planned_segments
+BV1goUhzLET4,手套看着好好的，戴上却会出事,,,,pool_plus_all_segments,2,0,0,0,0,0.213,,all_sources_union
+BV1goUhzLET4,手套看着好好的，戴上却会出事,,,,adaptive_agent,1,0,0,0,0,0.098,,no_danmaku

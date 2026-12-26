@@ -1,0 +1,336 @@
+{
+  "generated_at": "2026-12-23 14:28:19",
+  "interval_seconds": 1.5,
+  "notes": [
+    "公开接口、内存去重、不写入主数据库。",
+    "元数据请求为所有策略共同前置成本，未计入策略 requests。",
+    "coverage_proxy = 唯一dmid数 / 视频页 danmaku_count；页面计数不是可获取全量真值。",
+    "Agent 策略基于实际分段响应前缀和相同阈值模拟；未启用登录态历史接口。"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1FS8J6iE49",
+      "title": "【沈月】当我变得慢慢的 就会出现这样慢慢的深夜电台",
+      "duration_seconds": 352,
+      "page_danmaku_count": 6388,
+      "total_segments": 1,
+      "metadata_requests": 1,
+      "metadata_elapsed_seconds": 0.197,
+      "mode_decision": {
+        "mode": "pool_only",
+        "reason": "短视频且弹幕池返回量达到阈值，暂不请求全部分段。",
+        "input_state": {
+          "duration_seconds": 352,
+          "duration_minutes": 5.87,
+          "page_danmaku_count": 6388,
+          "pool_returned": 1200,
+          "danmaku_per_minute": 1088.86,
+          "thresholds": {
+            "short_video_minutes": 10,
+            "long_video_minutes": 30,
+            "pool_danmaku_enough": 800,
+            "min_danmaku_per_minute": 10
+          }
+        }
+      },
+      "failed_segments": [],
+      "segment_metrics": [
+        {
+          "index": 1,
+          "returned": 144,
+          "response_unique": 144,
+          "new_vs_known": 136,
+          "overlap_pool": 8,
+          "new_pool_overlap": 8,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.391,
+          "error": null
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed_pool",
+          "requests": 1,
+          "returned_records": 1200,
+          "unique_danmaku": 1200,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.236,
+          "coverage_proxy": 0.18785222291797118,
+          "stop_reason": "single_pool_request"
+        },
+        {
+          "strategy": "full_segments",
+          "requests": 1,
+          "returned_records": 144,
+          "unique_danmaku": 144,
+          "new_vs_pool": 136,
+          "overlap_with_pool": 8,
+          "elapsed_seconds": 0.391,
+          "coverage_proxy": 0.022542266750156543,
+          "stop_reason": "all_planned_segments"
+        },
+        {
+          "strategy": "pool_plus_all_segments",
+          "requests": 2,
+          "returned_records": 1344,
+          "unique_danmaku": 1336,
+          "new_vs_pool": 136,
+          "overlap_with_pool": 8,
+          "elapsed_seconds": 0.627,
+          "coverage_proxy": 0.20914214151534127,
+          "stop_reason": "all_sources_union"
+        },
+        {
+          "strategy": "adaptive_agent",
+          "requests": 1,
+          "returned_records": 1200,
+          "unique_danmaku": 1200,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.236,
+          "coverage_proxy": 0.18785222291797118,
+          "stop_reason": "pool_only"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1n21Ez9EQs",
+      "title": "最想回家的一集 | 骑有此理环海南岛篇EP03",
+      "duration_seconds": 2453,
+      "page_danmaku_count": 13416,
+      "total_segments": 7,
+      "metadata_requests": 1,
+      "metadata_elapsed_seconds": 0.219,
+      "mode_decision": {
+        "mode": "segment_supplement",
+        "reason": "视频较长或页面弹幕密度偏低，使用分段接口补充时间轴数据。",
+        "input_state": {
+          "duration_seconds": 2453,
+          "duration_minutes": 40.88,
+          "page_danmaku_count": 13416,
+          "pool_returned": 7200,
+          "danmaku_per_minute": 328.15,
+          "thresholds": {
+            "short_video_minutes": 10,
+            "long_video_minutes": 30,
+            "pool_danmaku_enough": 800,
+            "min_danmaku_per_minute": 10
+          }
+        }
+      },
+      "failed_segments": [],
+      "segment_metrics": [
+        {
+          "index": 1,
+          "returned": 113,
+          "response_unique": 113,
+          "new_vs_known": 39,
+          "overlap_pool": 74,
+          "new_pool_overlap": 74,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.195,
+          "error": null
+        },
+        {
+          "index": 2,
+          "returned": 136,
+          "response_unique": 136,
+          "new_vs_known": 65,
+          "overlap_pool": 71,
+          "new_pool_overlap": 71,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.237,
+          "error": null
+        },
+        {
+          "index": 3,
+          "returned": 138,
+          "response_unique": 138,
+          "new_vs_known": 45,
+          "overlap_pool": 93,
+          "new_pool_overlap": 93,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.253,
+          "error": null
+        },
+        {
+          "index": 4,
+          "returned": 143,
+          "response_unique": 143,
+          "new_vs_known": 34,
+          "overlap_pool": 109,
+          "new_pool_overlap": 109,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.239,
+          "error": null
+        },
+        {
+          "index": 5,
+          "returned": 123,
+          "response_unique": 123,
+          "new_vs_known": 35,
+          "overlap_pool": 88,
+          "new_pool_overlap": 88,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.186,
+          "error": null
+        },
+        {
+          "index": 6,
+          "returned": 149,
+          "response_unique": 149,
+          "new_vs_known": 45,
+          "overlap_pool": 104,
+          "new_pool_overlap": 104,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.197,
+          "error": null
+        },
+        {
+          "index": 7,
+          "returned": 122,
+          "response_unique": 122,
+          "new_vs_known": 16,
+          "overlap_pool": 106,
+          "new_pool_overlap": 106,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.204,
+          "error": null
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed_pool",
+          "requests": 1,
+          "returned_records": 7200,
+          "unique_danmaku": 7200,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.329,
+          "coverage_proxy": 0.5366726296958855,
+          "stop_reason": "single_pool_request"
+        },
+        {
+          "strategy": "full_segments",
+          "requests": 7,
+          "returned_records": 924,
+          "unique_danmaku": 924,
+          "new_vs_pool": 279,
+          "overlap_with_pool": 645,
+          "elapsed_seconds": 10.511,
+          "coverage_proxy": 0.06887298747763863,
+          "stop_reason": "all_planned_segments"
+        },
+        {
+          "strategy": "pool_plus_all_segments",
+          "requests": 8,
+          "returned_records": 8124,
+          "unique_danmaku": 7479,
+          "new_vs_pool": 279,
+          "overlap_with_pool": 645,
+          "elapsed_seconds": 10.84,
+          "coverage_proxy": 0.557468694096601,
+          "stop_reason": "all_sources_union"
+        },
+        {
+          "strategy": "adaptive_agent",
+          "requests": 8,
+          "returned_records": 8124,
+          "unique_danmaku": 7479,
+          "new_vs_pool": 279,
+          "overlap_with_pool": 645,
+          "elapsed_seconds": 10.84,
+          "coverage_proxy": 0.557468694096601,
+          "stop_reason": "stop_completed"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1goUhzLET4",
+      "title": "手套看着好好的，戴上却会出事",
+      "duration_seconds": 59,
+      "page_danmaku_count": 0,
+      "total_segments": 1,
+      "metadata_requests": 1,
+      "metadata_elapsed_seconds": 0.139,
+      "mode_decision": {
+        "mode": "no_danmaku",
+        "reason": "视频信息与弹幕池均显示无弹幕，跳过分段请求。",
+        "input_state": {
+          "duration_seconds": 59,
+          "duration_minutes": 0.98,
+          "page_danmaku_count": 0,
+          "pool_returned": 0,
+          "danmaku_per_minute": 0.0,
+          "thresholds": {
+            "short_video_minutes": 10,
+            "long_video_minutes": 30,
+            "pool_danmaku_enough": 800,
+            "min_danmaku_per_minute": 10
+          }
+        }
+      },
+      "failed_segments": [],
+      "segment_metrics": [
+        {
+          "index": 1,
+          "returned": 0,
+          "response_unique": 0,
+          "new_vs_known": 0,
+          "overlap_pool": 0,
+          "new_pool_overlap": 0,
+          "overlap_previous_segments": 0,
+          "elapsed_seconds": 0.115,
+          "error": null
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed_pool",
+          "requests": 1,
+          "returned_records": 0,
+          "unique_danmaku": 0,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.098,
+          "coverage_proxy": null,
+          "stop_reason": "single_pool_request"
+        },
+        {
+          "strategy": "full_segments",
+          "requests": 1,
+          "returned_records": 0,
+          "unique_danmaku": 0,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.115,
+          "coverage_proxy": null,
+          "stop_reason": "all_planned_segments"
+        },
+        {
+          "strategy": "pool_plus_all_segments",
+          "requests": 2,
+          "returned_records": 0,
+          "unique_danmaku": 0,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.213,
+          "coverage_proxy": null,
+          "stop_reason": "all_sources_union"
+        },
+        {
+          "strategy": "adaptive_agent",
+          "requests": 1,
+          "returned_records": 0,
+          "unique_danmaku": 0,
+          "new_vs_pool": 0,
+          "overlap_with_pool": 0,
+          "elapsed_seconds": 0.098,
+          "coverage_proxy": null,
+          "stop_reason": "no_danmaku"
+        }
+      ]
+    }
+  ]
+}

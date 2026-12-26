@@ -1,0 +1,47 @@
+# 敏感配置
+.env
+*.cookie
+*cookie*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 外部数据集、派生处理数据与导出文件（保留本地，不随代码提交）
+data/external/
+data/processed/
+data/exports/
+
+# 数据库与采集原始数据（按课程隐私要求不提交）
+data/raw/*.db
+data/raw/*.sqlite
+data/raw/*.sqlite3
+data/raw/*.xml
+data/raw/*.bin
+
+# 模型与临时文件
+models/
+*.pkl
+*.joblib
+*.tmp
+.cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本地数据、导出表格与数据集
+data/
+*.xlsx
+*.xls
+
+# 课程报告和 Office 临时文件（含个人信息，不随代码仓库公开）
+*.docx
+*.doc
+*.pdf
+~$*
+
+# 本地生成图表（可由代码重新生成，开源前再按需挑选）
+reports/figures/

@@ -1,0 +1,76 @@
+# 采集与 Agent 决策配置
+collection:
+  # 请求控制
+  request:
+    concurrency: 2
+    initial_interval_seconds: 1.0
+    backoff_base_seconds: 1.0
+    max_backoff_seconds: 15.0
+    max_retries: 3
+    timeout_seconds: 10
+
+  # 采集模式判断阈值
+  mode:
+    short_video_minutes: 10
+    long_video_minutes: 30
+    pool_danmaku_enough: 800
+    min_danmaku_per_minute: 10
+
+  # 停止条件
+  stop:
+    consecutive_low_gain_segments: 2
+    js_divergence_threshold: 0.02
+    min_new_danmaku_per_segment: 5
+
+  # 缓存
+  cache:
+    enabled: true
+    incremental_check: true
+    ttl_hours: 6
+
+  # 可选登录态历史补采
+  history:
+    target_coverage_ratio: 0.8
+    max_dates: 5
+    consecutive_zero_dates_before_stop: 2
+
+  # 采集完成后的本地可视化；绘图失败不影响采集和入库
+  visualization:
+    enabled: true
+    min_danmaku: 50
+    max_words: 120
+    wordcloud: true
+    time_histogram: true
+    output_dir: reports/figures
+
+# 情绪曲线配置
+curve:
+  window_seconds:
+    short_video: 15
+    medium_video: 30
+    long_video: 60
+  short_video_minutes: 10
+  long_video_minutes: 30
+  min_danmaku_per_window: 3
+  event:
+    peak_prominence: 0.1
+    valley_prominence: 0.1
+    js_divergence_threshold: 0.15
+
+# 模型配置
+model:
+  default_version: baseline_tfidf_lr
+  sentiment_labels:
+    - positive
+    - neutral
+    - negative
+  irony_labels:
+    - irony
+    - normal
+    - unknown
+  training:
+    random_seed: 42
+    max_sequence_length: 128
+    batch_size: 16
+    epochs: 3
+    learning_rate: 1.0e-4
